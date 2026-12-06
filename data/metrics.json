@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T16:46:43Z",
+  "generated_at": "2026-12-06T16:46:32Z",
   "summary": {
-    "total_reach": 251460,
-    "total_impressions": 566634,
-    "total_clicks": 16233,
-    "total_conversions": 2560,
-    "avg_ctr": 0.0286,
+    "total_reach": 122578,
+    "total_impressions": 286602,
+    "total_clicks": 11348,
+    "total_conversions": 1864,
+    "avg_ctr": 0.0396,
     "active_campaigns": 4
   },
   "campaigns": [
@@ -13,40 +13,40 @@
       "name": "Spring Sale 2026",
       "channel": "Email",
       "status": "Active",
-      "reach": 69437,
-      "impressions": 171171,
-      "clicks": 3294,
-      "conversions": 557,
-      "open_rate": 0.399,
-      "ctr": 0.0192,
+      "reach": 33403,
+      "impressions": 97245,
+      "clicks": 3684,
+      "conversions": 722,
+      "open_rate": 0.29,
+      "ctr": 0.0379,
       "daily_trend": [
         {
-          "date": "2026-11-29",
-          "reach": 77439
-        },
-        {
           "date": "2026-11-30",
-          "reach": 56216
+          "reach": 39005
         },
         {
           "date": "2026-12-01",
-          "reach": 80623
+          "reach": 29684
         },
         {
           "date": "2026-12-02",
-          "reach": 68710
+          "reach": 26472
         },
         {
           "date": "2026-12-03",
-          "reach": 53174
+          "reach": 39550
         },
         {
           "date": "2026-12-04",
-          "reach": 77769
+          "reach": 31144
         },
         {
           "date": "2026-12-05",
-          "reach": 55783
+          "reach": 25306
+        },
+        {
+          "date": "2026-12-06",
+          "reach": 33449
         }
       ]
     },
@@ -54,40 +54,40 @@
       "name": "Product Launch - Pro Plan",
       "channel": "Social",
       "status": "Active",
-      "reach": 74508,
-      "impressions": 155552,
-      "clicks": 5676,
-      "conversions": 748,
+      "reach": 35048,
+      "impressions": 55998,
+      "clicks": 3778,
+      "conversions": 647,
       "open_rate": null,
-      "ctr": 0.0365,
+      "ctr": 0.0675,
       "daily_trend": [
         {
-          "date": "2026-11-29",
-          "reach": 84332
-        },
-        {
           "date": "2026-11-30",
-          "reach": 81969
+          "reach": 31613
         },
         {
           "date": "2026-12-01",
-          "reach": 91303
+          "reach": 36171
         },
         {
           "date": "2026-12-02",
-          "reach": 66621
+          "reach": 42345
         },
         {
           "date": "2026-12-03",
-          "reach": 62688
+          "reach": 27632
         },
         {
           "date": "2026-12-04",
-          "reach": 57724
+          "reach": 41544
         },
         {
           "date": "2026-12-05",
-          "reach": 72058
+          "reach": 31713
+        },
+        {
+          "date": "2026-12-06",
+          "reach": 43629
         }
       ]
     },
@@ -95,40 +95,40 @@
       "name": "Weekly Newsletter",
       "channel": "Email",
       "status": "Active",
-      "reach": 33115,
-      "impressions": 53064,
-      "clicks": 1039,
-      "conversions": 105,
-      "open_rate": 0.405,
-      "ctr": 0.0196,
+      "reach": 16035,
+      "impressions": 36550,
+      "clicks": 542,
+      "conversions": 63,
+      "open_rate": 0.332,
+      "ctr": 0.0148,
       "daily_trend": [
         {
-          "date": "2026-11-29",
-          "reach": 34987
-        },
-        {
           "date": "2026-11-30",
-          "reach": 40599
+          "reach": 12143
         },
         {
           "date": "2026-12-01",
-          "reach": 27817
+          "reach": 19261
         },
         {
           "date": "2026-12-02",
-          "reach": 32793
+          "reach": 18967
         },
         {
           "date": "2026-12-03",
-          "reach": 33673
+          "reach": 18067
         },
         {
           "date": "2026-12-04",
-          "reach": 29759
+          "reach": 17995
         },
         {
           "date": "2026-12-05",
-          "reach": 26586
+          "reach": 19361
+        },
+        {
+          "date": "2026-12-06",
+          "reach": 17549
         }
       ]
     },
@@ -136,40 +136,40 @@
       "name": "Re-engagement Campaign",
       "channel": "Email",
       "status": "Paused",
-      "reach": 11006,
-      "impressions": 32649,
-      "clicks": 579,
-      "conversions": 80,
-      "open_rate": 0.418,
-      "ctr": 0.0177,
+      "reach": 23547,
+      "impressions": 45500,
+      "clicks": 2642,
+      "conversions": 429,
+      "open_rate": 0.305,
+      "ctr": 0.0581,
       "daily_trend": [
         {
-          "date": "2026-11-29",
-          "reach": 11494
-        },
-        {
           "date": "2026-11-30",
-          "reach": 10602
+          "reach": 25821
         },
         {
           "date": "2026-12-01",
-          "reach": 10899
+          "reach": 26631
         },
         {
           "date": "2026-12-02",
-          "reach": 13106
+          "reach": 25697
         },
         {
           "date": "2026-12-03",
-          "reach": 9632
+          "reach": 20286
         },
         {
           "date": "2026-12-04",
-          "reach": 9140
+          "reach": 23475
         },
         {
           "date": "2026-12-05",
-          "reach": 10238
+          "reach": 19024
+        },
+        {
+          "date": "2026-12-06",
+          "reach": 29070
         }
       ]
     },
@@ -177,40 +177,40 @@
       "name": "Brand Awareness Q2",
       "channel": "Display",
       "status": "Active",
-      "reach": 74400,
-      "impressions": 186847,
-      "clicks": 6224,
-      "conversions": 1150,
+      "reach": 38092,
+      "impressions": 96809,
+      "clicks": 3344,
+      "conversions": 432,
       "open_rate": null,
-      "ctr": 0.0333,
+      "ctr": 0.0345,
       "daily_trend": [
         {
-          "date": "2026-11-29",
-          "reach": 67794
-        },
-        {
           "date": "2026-11-30",
-          "reach": 82556
+          "reach": 32183
         },
         {
           "date": "2026-12-01",
-          "reach": 65692
+          "reach": 40925
         },
         {
           "date": "2026-12-02",
-          "reach": 57035
+          "reach": 45466
         },
         {
           "date": "2026-12-03",
-          "reach": 82193
+          "reach": 29488
         },
         {
           "date": "2026-12-04",
-          "reach": 90881
+          "reach": 33460
         },
         {
           "date": "2026-12-05",
-          "reach": 56099
+          "reach": 31630
+        },
+        {
+          "date": "2026-12-06",
+          "reach": 41946
         }
       ]
     }
